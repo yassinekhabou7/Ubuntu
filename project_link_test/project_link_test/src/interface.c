@@ -59,10 +59,11 @@ create_mywindow (void)
   gtk_fixed_put (GTK_FIXED (fixed1), buttonHello, 152, 144);
   gtk_widget_set_size_request (buttonHello, 102, 33);
 
-  labelHello = gtk_label_new (_("label2"));
+  labelHello = gtk_label_new (_("bro what????"));
   gtk_widget_show (labelHello);
-  gtk_fixed_put (GTK_FIXED (fixed1), labelHello, 135, 229);
-  gtk_widget_set_size_request (labelHello, 172, 55);
+  gtk_fixed_put (GTK_FIXED (fixed1), labelHello, 88, 229);
+  gtk_widget_set_size_request (labelHello, 227, 55);
+  gtk_misc_set_alignment (GTK_MISC (labelHello), 0, 0.5);
 
   g_signal_connect ((gpointer) buttonHello, "clicked",
                     G_CALLBACK (on_buttonHello_clicked),
