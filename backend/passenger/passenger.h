@@ -19,6 +19,7 @@ typedef struct {
 	char ville[50];
 	date expass; //date d'expiration passeport
 	char passcode[20]; //code passeport
+	char phone[10]; //numéro de téléphone
 	char mail[50]; //adresse E_mail
 	char password[50];//mot de passe de connexion
 }passenger;

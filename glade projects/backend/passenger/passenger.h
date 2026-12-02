@@ -23,6 +23,7 @@ typedef struct {
 	char mail[50]; //adresse E_mail
 	char password[50];//mot de passe de connexion
 	int pts;//points de fidélité
+	char phone[10];
 }passenger;
 int ajoutpassenger(char *,passenger);
 int modifpassenger(char *,int,passenger);
@@ -32,4 +33,5 @@ int rechernom(char *,char *,char *);
 int recherpnom(char *,char *,char *);
 int ajoutpoints(char *,int ,int );//(nom_fichier,Id,montant_dépensé)
 int lvl_fidelite(char *,int);
+int rechermail(char file[],char searchf[],char mail[]);
 #endif //passenger_H_included

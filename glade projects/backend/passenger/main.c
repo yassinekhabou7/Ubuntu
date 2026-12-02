@@ -35,7 +35,8 @@ void main(){
     "TN123456",         // passcode
     "ahmed@example.com",// mail
     "Pass1234",         // password
-    50                  //points de fidélité 
+    50,                 //points de fidélité
+    "50233480"            //numéro de téléphone 
 	};
 	x=ajoutpassenger("passenger.txt",p);
 	if(x==1){
@@ -59,7 +60,8 @@ void main(){
     "TN987654",              // passcode
     "sami@example.com",      // mail
     "Sami2026",               // password
-    500                     //points de fidélité
+    500,                    //points de fidélité
+    "27811368"                //numéro de téléphone
 };
 	x=ajoutpassenger("passenger.txt",p2);
 	if(x==1){
@@ -122,7 +124,8 @@ void main(){
     "TN123456",         // passcode
     "ahmed@example.com",// mail
     "Pass1234",         // password
-    80                  //points de fidélité 
+    80,                 //points de fidélité
+    "50233480"            //numéro de téléphone 
 	};
 	x=modifpassenger("passenger.txt",1001,p1);
 	if(x==-1)
