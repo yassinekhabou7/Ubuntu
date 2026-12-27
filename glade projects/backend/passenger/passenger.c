@@ -239,8 +239,3 @@ int rechermail(char file[],char searchf[],char mail[]){
 //remove(filename);
 //rename("tmp.txt",filename);
 
-/*void main(){
-	FILE *g;
-	g=fopen("passenger.txt",'r');
-	fscanf(g,"%d",&x);
-}*/
