@@ -54,7 +54,7 @@ void aff_tree(GtkWidget *liste){
 		col=gtk_tree_view_column_new_with_attributes("telephone",render,"text",PHONE,NULL);
 		gtk_tree_view_append_column(GTK_TREE_VIEW(liste),col);
 		
-		store=gtk_list_store_new(COLUMNS,G_TYPE_STRING,G_TYPE_STRING,G_TYPE_STRING,G_TYPE_STRING,G_TYPE_STRING,G_TUPE_STRING,G_TYPE_STRING,G_TYPE_INT,G_TYPE_STRING);
+		store=gtk_list_store_new(COLUMNS,G_TYPE_INT,G_TYPE_STRING,G_TYPE_STRING,G_TYPE_STRING,G_TYPE_STRING,G_TUPE_STRING,G_TYPE_STRING,G_TYPE_INT,G_TYPE_STRING);
 		f=fopen("passenger.txt","r");
 		if(f==NULL){
 			return;
