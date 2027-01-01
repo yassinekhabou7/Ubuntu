@@ -593,7 +593,7 @@ create_admin_main_window (void)
   tooltips = gtk_tooltips_new ();
 
   admin_main_window = gtk_window_new (GTK_WINDOW_TOPLEVEL);
-  gtk_window_set_title (GTK_WINDOW (admin_main_window), _("window1"));
+  gtk_window_set_title (GTK_WINDOW (admin_main_window), _("admin_main_window"));
 
   notebook1 = gtk_notebook_new ();
   gtk_widget_show (notebook1);
@@ -3819,6 +3819,84 @@ create_admin_main_window (void)
   g_signal_connect ((gpointer) notebook2, "realize",
                     G_CALLBACK (on_notebook2_realize),
                     NULL);
+  g_signal_connect ((gpointer) spin_filtre_capacite_min, "changed",
+                    G_CALLBACK (on_spin_filtre_capacite_min_changed),
+                    NULL);
+  g_signal_connect ((gpointer) spin_filtre_capacite_max, "changed",
+                    G_CALLBACK (on_spin_filtre_capacite_max_changed),
+                    NULL);
+  g_signal_connect ((gpointer) btn_reinitialiser, "clicked",
+                    G_CALLBACK (on_btn_reinitialiser_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_rechercher, "clicked",
+                    G_CALLBACK (on_btn_rechercher_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_actualiser, "clicked",
+                    G_CALLBACK (on_btn_actualiser_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_ouvrir_ajouter, "clicked",
+                    G_CALLBACK (on_btn_ouvrir_ajouter_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_ouvrir_modifier, "clicked",
+                    G_CALLBACK (on_btn_ouvrir_modifier_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_supprimer, "clicked",
+                    G_CALLBACK (on_btn_supprimer_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_ouvrir_disponibilite, "clicked",
+                    G_CALLBACK (on_btn_ouvrir_disponibilite_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_ouvrir_consulter, "clicked",
+                    G_CALLBACK (on_btn_ouvrir_consulter_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) spin_ajout_capacite, "changed",
+                    G_CALLBACK (on_spin_ajout_capacite_changed),
+                    NULL);
+  g_signal_connect ((gpointer) spin_ajout_vols, "changed",
+                    G_CALLBACK (on_spin_ajout_vols_changed),
+                    NULL);
+  g_signal_connect ((gpointer) spin_ajout_places_reservees, "changed",
+                    G_CALLBACK (on_spin_ajout_places_reservees_changed),
+                    NULL);
+  g_signal_connect ((gpointer) btn_ajout_effacer, "clicked",
+                    G_CALLBACK (on_btn_ajout_effacer_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_ajouter, "clicked",
+                    G_CALLBACK (on_btn_ajouter_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_modif_charger, "clicked",
+                    G_CALLBACK (on_btn_modif_charger_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) spin_modif_capacite, "changed",
+                    G_CALLBACK (on_spin_modif_capacite_changed),
+                    NULL);
+  g_signal_connect ((gpointer) spin_modif_vols, "changed",
+                    G_CALLBACK (on_spin_modif_vols_changed),
+                    NULL);
+  g_signal_connect ((gpointer) spin_modif_places_reservees, "changed",
+                    G_CALLBACK (on_spin_modif_places_reservees_changed),
+                    NULL);
+  g_signal_connect ((gpointer) btn_modif_annuler, "clicked",
+                    G_CALLBACK (on_btn_modif_annuler_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_modifier, "clicked",
+                    G_CALLBACK (on_btn_modifier_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) spin_dispo_places, "changed",
+                    G_CALLBACK (on_spin_dispo_places_changed),
+                    NULL);
+  g_signal_connect ((gpointer) btn_dispo_rechercher, "clicked",
+                    G_CALLBACK (on_btn_dispo_rechercher_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) spin_calc_capacite, "changed",
+                    G_CALLBACK (on_spin_calc_capacite_changed),
+                    NULL);
+  g_signal_connect ((gpointer) spin_calc_reservees, "changed",
+                    G_CALLBACK (on_spin_calc_reservees_changed),
+                    NULL);
+  g_signal_connect ((gpointer) btn_consulter_rechercher, "clicked",
+                    G_CALLBACK (on_btn_consulter_rechercher_clicked),
+                    NULL);
 
   /* Store pointers to all widgets, for use by lookup_widget(). */
   GLADE_HOOKUP_OBJECT_NO_REF (admin_main_window, admin_main_window, "admin_main_window");
@@ -6112,13 +6190,12 @@ create_login_window (void)
   GtkWidget *button88;
   GtkWidget *vseparator13;
   GtkWidget *button_login;
+  GtkWidget *label416;
   GtkWidget *entry_login_mail;
   GtkWidget *entry_login_password;
   GtkWidget *checkbutton_remember_me;
   GtkWidget *label418;
   GtkWidget *label417;
-  GtkWidget *label416;
-  GtkWidget *label_login_message;
 
   login_window = gtk_window_new (GTK_WINDOW_TOPLEVEL);
   gtk_window_set_title (GTK_WINDOW (login_window), _("login/signup"));
@@ -6145,6 +6222,12 @@ create_login_window (void)
   button_login = gtk_button_new_with_mnemonic (_("login"));
   gtk_widget_show (button_login);
   gtk_box_pack_start (GTK_BOX (hbox69), button_login, FALSE, FALSE, 0);
+
+  label416 = gtk_label_new (_("welcome to our app"));
+  gtk_widget_show (label416);
+  gtk_fixed_put (GTK_FIXED (fixed3), label416, 72, 0);
+  gtk_widget_set_size_request (label416, 464, 167);
+  gtk_label_set_justify (GTK_LABEL (label416), GTK_JUSTIFY_CENTER);
 
   entry_login_mail = gtk_entry_new ();
   gtk_widget_show (entry_login_mail);
@@ -6175,17 +6258,6 @@ create_login_window (void)
   gtk_widget_set_size_request (label417, 41, 17);
   gtk_misc_set_alignment (GTK_MISC (label417), 0, 0.5);
 
-  label416 = gtk_label_new (_("welcome to our app"));
-  gtk_widget_show (label416);
-  gtk_fixed_put (GTK_FIXED (fixed3), label416, 72, 0);
-  gtk_widget_set_size_request (label416, 464, 167);
-  gtk_label_set_justify (GTK_LABEL (label416), GTK_JUSTIFY_CENTER);
-
-  label_login_message = gtk_label_new ("");
-  gtk_widget_show (label_login_message);
-  gtk_fixed_put (GTK_FIXED (fixed3), label_login_message, 160, 368);
-  gtk_widget_set_size_request (label_login_message, 349, 26);
-
   g_signal_connect ((gpointer) button_login, "clicked",
                     G_CALLBACK (on_button_login_clicked),
                     NULL);
@@ -6197,13 +6269,12 @@ create_login_window (void)
   GLADE_HOOKUP_OBJECT (login_window, button88, "button88");
   GLADE_HOOKUP_OBJECT (login_window, vseparator13, "vseparator13");
   GLADE_HOOKUP_OBJECT (login_window, button_login, "button_login");
+  GLADE_HOOKUP_OBJECT (login_window, label416, "label416");
   GLADE_HOOKUP_OBJECT (login_window, entry_login_mail, "entry_login_mail");
   GLADE_HOOKUP_OBJECT (login_window, entry_login_password, "entry_login_password");
   GLADE_HOOKUP_OBJECT (login_window, checkbutton_remember_me, "checkbutton_remember_me");
   GLADE_HOOKUP_OBJECT (login_window, label418, "label418");
   GLADE_HOOKUP_OBJECT (login_window, label417, "label417");
-  GLADE_HOOKUP_OBJECT (login_window, label416, "label416");
-  GLADE_HOOKUP_OBJECT (login_window, label_login_message, "label_login_message");
 
   return login_window;
 }

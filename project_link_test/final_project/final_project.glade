@@ -5,7 +5,7 @@
 
 <widget class="GtkWindow" id="admin_main_window">
   <property name="visible">True</property>
-  <property name="title" translatable="yes">window1</property>
+  <property name="title" translatable="yes">admin_main_window</property>
   <property name="type">GTK_WINDOW_TOPLEVEL</property>
   <property name="window_position">GTK_WIN_POS_NONE</property>
   <property name="modal">False</property>
@@ -7537,6 +7537,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">0 0 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_filtre_capacite_min_changed" last_modification_time="Wed, 30 Dec 2026 10:23:53 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">1</property>
@@ -7590,6 +7591,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">0 0 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_filtre_capacite_max_changed" last_modification_time="Wed, 30 Dec 2026 10:26:56 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">3</property>
@@ -7669,6 +7671,7 @@ Première</property>
 			      <property name="use_underline">True</property>
 			      <property name="relief">GTK_RELIEF_NORMAL</property>
 			      <property name="focus_on_click">True</property>
+			      <signal name="clicked" handler="on_btn_reinitialiser_clicked" last_modification_time="Wed, 30 Dec 2026 10:27:32 GMT"/>
 			    </widget>
 			  </child>
 
@@ -7680,6 +7683,7 @@ Première</property>
 			      <property name="use_underline">True</property>
 			      <property name="relief">GTK_RELIEF_NORMAL</property>
 			      <property name="focus_on_click">True</property>
+			      <signal name="clicked" handler="on_btn_rechercher_clicked" last_modification_time="Wed, 30 Dec 2026 10:27:56 GMT"/>
 			    </widget>
 			  </child>
 			</widget>
@@ -7765,6 +7769,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_actualiser_clicked" last_modification_time="Wed, 30 Dec 2026 10:28:23 GMT"/>
 		    </widget>
 		    <packing>
 		      <property name="padding">0</property>
@@ -7781,6 +7786,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_ouvrir_ajouter_clicked" last_modification_time="Wed, 30 Dec 2026 10:28:37 GMT"/>
 		    </widget>
 		    <packing>
 		      <property name="padding">0</property>
@@ -7797,6 +7803,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_ouvrir_modifier_clicked" last_modification_time="Wed, 30 Dec 2026 10:28:49 GMT"/>
 		    </widget>
 		    <packing>
 		      <property name="padding">0</property>
@@ -7813,6 +7820,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_supprimer_clicked" last_modification_time="Wed, 30 Dec 2026 10:29:01 GMT"/>
 		    </widget>
 		    <packing>
 		      <property name="padding">0</property>
@@ -7829,6 +7837,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_ouvrir_disponibilite_clicked" last_modification_time="Wed, 30 Dec 2026 10:29:14 GMT"/>
 		    </widget>
 		    <packing>
 		      <property name="padding">0</property>
@@ -7845,6 +7854,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_ouvrir_consulter_clicked" last_modification_time="Wed, 30 Dec 2026 10:29:40 GMT"/>
 		    </widget>
 		    <packing>
 		      <property name="padding">0</property>
@@ -8249,6 +8259,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">150 1 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_ajout_capacite_changed" last_modification_time="Wed, 30 Dec 2026 10:31:24 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">1</property>
@@ -8406,6 +8417,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">0 0 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_ajout_vols_changed" last_modification_time="Wed, 30 Dec 2026 10:31:43 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">1</property>
@@ -8459,6 +8471,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">0 0 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_ajout_places_reservees_changed" last_modification_time="Wed, 30 Dec 2026 10:32:33 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">1</property>
@@ -8567,6 +8580,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_ajout_effacer_clicked" last_modification_time="Wed, 30 Dec 2026 10:32:57 GMT"/>
 		    </widget>
 		  </child>
 
@@ -8578,6 +8592,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_ajouter_clicked" last_modification_time="Wed, 30 Dec 2026 10:33:06 GMT"/>
 		    </widget>
 		  </child>
 		</widget>
@@ -8702,6 +8717,7 @@ Première</property>
 			  <property name="use_underline">True</property>
 			  <property name="relief">GTK_RELIEF_NORMAL</property>
 			  <property name="focus_on_click">True</property>
+			  <signal name="clicked" handler="on_btn_modif_charger_clicked" last_modification_time="Wed, 30 Dec 2026 10:35:52 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">2</property>
@@ -8910,6 +8926,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">150 1 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_modif_capacite_changed" last_modification_time="Wed, 30 Dec 2026 10:34:06 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">1</property>
@@ -9067,6 +9084,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">0 0 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_modif_vols_changed" last_modification_time="Wed, 30 Dec 2026 10:34:24 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">1</property>
@@ -9120,6 +9138,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">0 0 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_modif_places_reservees_changed" last_modification_time="Wed, 30 Dec 2026 10:34:43 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">1</property>
@@ -9203,6 +9222,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_modif_annuler_clicked" last_modification_time="Wed, 30 Dec 2026 10:35:03 GMT"/>
 		    </widget>
 		  </child>
 
@@ -9214,6 +9234,7 @@ Première</property>
 		      <property name="use_underline">True</property>
 		      <property name="relief">GTK_RELIEF_NORMAL</property>
 		      <property name="focus_on_click">True</property>
+		      <signal name="clicked" handler="on_btn_modifier_clicked" last_modification_time="Wed, 30 Dec 2026 10:35:24 GMT"/>
 		    </widget>
 		  </child>
 		</widget>
@@ -9530,6 +9551,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">1 1 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_dispo_places_changed" last_modification_time="Wed, 30 Dec 2026 10:36:23 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">1</property>
@@ -9556,6 +9578,7 @@ Première</property>
 			      <property name="use_underline">True</property>
 			      <property name="relief">GTK_RELIEF_NORMAL</property>
 			      <property name="focus_on_click">True</property>
+			      <signal name="clicked" handler="on_btn_dispo_rechercher_clicked" last_modification_time="Wed, 30 Dec 2026 10:37:07 GMT"/>
 			    </widget>
 			  </child>
 			</widget>
@@ -9809,6 +9832,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">150 0 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_calc_capacite_changed" last_modification_time="Wed, 30 Dec 2026 11:01:34 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">1</property>
@@ -9862,6 +9886,7 @@ Première</property>
 			  <property name="snap_to_ticks">False</property>
 			  <property name="wrap">False</property>
 			  <property name="adjustment">96 0 1000 1 10 0</property>
+			  <signal name="changed" handler="on_spin_calc_reservees_changed" last_modification_time="Wed, 30 Dec 2026 10:56:16 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">3</property>
@@ -10146,6 +10171,7 @@ Première</property>
 			  <property name="use_underline">True</property>
 			  <property name="relief">GTK_RELIEF_NORMAL</property>
 			  <property name="focus_on_click">True</property>
+			  <signal name="clicked" handler="on_btn_consulter_rechercher_clicked" last_modification_time="Wed, 30 Dec 2026 10:38:51 GMT"/>
 			</widget>
 			<packing>
 			  <property name="left_attach">2</property>
@@ -15330,6 +15356,32 @@ Terminé</property>
       </child>
 
       <child>
+	<widget class="GtkLabel" id="label416">
+	  <property name="width_request">464</property>
+	  <property name="height_request">167</property>
+	  <property name="visible">True</property>
+	  <property name="label" translatable="yes">welcome to our app</property>
+	  <property name="use_underline">False</property>
+	  <property name="use_markup">False</property>
+	  <property name="justify">GTK_JUSTIFY_CENTER</property>
+	  <property name="wrap">False</property>
+	  <property name="selectable">False</property>
+	  <property name="xalign">0.5</property>
+	  <property name="yalign">0.5</property>
+	  <property name="xpad">0</property>
+	  <property name="ypad">0</property>
+	  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+	  <property name="width_chars">-1</property>
+	  <property name="single_line_mode">False</property>
+	  <property name="angle">0</property>
+	</widget>
+	<packing>
+	  <property name="x">72</property>
+	  <property name="y">0</property>
+	</packing>
+      </child>
+
+      <child>
 	<widget class="GtkEntry" id="entry_login_mail">
 	  <property name="width_request">312</property>
 	  <property name="height_request">33</property>
@@ -15438,58 +15490,6 @@ Terminé</property>
 	<packing>
 	  <property name="x">176</property>
 	  <property name="y">152</property>
-	</packing>
-      </child>
-
-      <child>
-	<widget class="GtkLabel" id="label416">
-	  <property name="width_request">464</property>
-	  <property name="height_request">167</property>
-	  <property name="visible">True</property>
-	  <property name="label" translatable="yes">welcome to our app</property>
-	  <property name="use_underline">False</property>
-	  <property name="use_markup">False</property>
-	  <property name="justify">GTK_JUSTIFY_CENTER</property>
-	  <property name="wrap">False</property>
-	  <property name="selectable">False</property>
-	  <property name="xalign">0.5</property>
-	  <property name="yalign">0.5</property>
-	  <property name="xpad">0</property>
-	  <property name="ypad">0</property>
-	  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-	  <property name="width_chars">-1</property>
-	  <property name="single_line_mode">False</property>
-	  <property name="angle">0</property>
-	</widget>
-	<packing>
-	  <property name="x">72</property>
-	  <property name="y">0</property>
-	</packing>
-      </child>
-
-      <child>
-	<widget class="GtkLabel" id="label_login_message">
-	  <property name="width_request">349</property>
-	  <property name="height_request">26</property>
-	  <property name="visible">True</property>
-	  <property name="label" translatable="yes"></property>
-	  <property name="use_underline">False</property>
-	  <property name="use_markup">False</property>
-	  <property name="justify">GTK_JUSTIFY_LEFT</property>
-	  <property name="wrap">False</property>
-	  <property name="selectable">False</property>
-	  <property name="xalign">0.5</property>
-	  <property name="yalign">0.5</property>
-	  <property name="xpad">0</property>
-	  <property name="ypad">0</property>
-	  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-	  <property name="width_chars">-1</property>
-	  <property name="single_line_mode">False</property>
-	  <property name="angle">0</property>
-	</widget>
-	<packing>
-	  <property name="x">160</property>
-	  <property name="y">368</property>
 	</packing>
       </child>
     </widget>
